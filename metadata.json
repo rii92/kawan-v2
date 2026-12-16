@@ -1,0 +1,6 @@
+{
+  "name": "Kawan Sanggau — RAG Chatbot & Audit BPS",
+  "description": "Versi penyempurnaan chatbot statistik Kawan Sanggau BPS Kabupaten Sanggau lengkap dengan hybrid RAG, uji benchmark retrieval, eksplorasi 1.773 chunk data BPS, dan dokumentasi audit kode.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
